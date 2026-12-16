@@ -5,9 +5,9 @@ En este repositorio dejo el desarrollo del examen de Introducción a las Bases d
 ## Archivos
 
 - **`01_Normalizacion_3FN.xlsx`**: Aquí está todo el proceso de normalización paso a paso desde la tabla inicial (0FN) hasta la Tercera Forma Normal (3FN), con la explicación de cada paso y las decisiones que tomé.
-- **`02_Diagrama_Conceptual_ER.md`** (y versión `.pdf`): Diagrama Conceptual Entidad-Relación donde muestro las entidades, cómo se relacionan, sus cardinalidades y las restricciones principales.
-- **`03_Diagrama_UML_ER.md`** (y versión `.pdf`): Diagrama UML E-R con la estructura final de la base de datos, incluyendo los atributos, las claves primarias (`PK`), las claves foráneas (`FK`) y las cardinalidades.
-- **`Diagramas_Tienda_Libros.pptx`**: Los diagramas los desarrollé principalmente en PowerPoint, pero con ayuda de la IA los pasé a archivos `.md`; en este archivo dejo evidencia de cómo los desarrollé en PowerPoint.
+- **`02_Diagrama_Conceptual_ER.md`**: Diagrama Conceptual Entidad-Relación donde muestro las entidades, cómo se relacionan, sus cardinalidades y las restricciones principales.
+- **`03_Diagrama_UML_ER.md`**: Diagrama UML E-R con la estructura final de la base de datos, incluyendo los atributos, las claves primarias (Pk), las claves foráneas (FK) y las cardinalidades.
+- **`Diagramas_en_powerpoint.pptx`**: Los diagramas los desarrollé principalmente en PowerPoint, pero con ayuda de la IA los pasé a archivos .md; en este archivo dejo evidencia de cómo los desarrollé en PowerPoint.
 
 ## Decisiones que tomé en el diseño
 
